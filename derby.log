@@ -1,0 +1,13 @@
+----------------------------------------------------------------
+Fri Dec 19 10:14:22 IST 2025:
+Booting Derby version The Apache Software Foundation - Apache Derby - 10.17.1.0 - (1913217): instance a816c00e-019b-34ec-540d-00000264f518 
+on database directory /Users/manender/Desktop/studentmanagementderby/studentDB with class loader org.codehaus.mojo.exec.URLClassLoaderBuilder$ExecJavaClassLoader@2ab5afc7 
+Loaded from file:/Users/manender/.m2/repository/org/apache/derby/derby/10.17.1.0/derby-10.17.1.0.jar
+java.vendor=Homebrew
+java.runtime.version=25.0.1
+user.dir=/Users/manender/Desktop/studentmanagementderby
+os.name=Mac OS X
+os.arch=aarch64
+os.version=15.5
+derby.system.home=null
+Database Class Loader started - derby.database.classpath=''
